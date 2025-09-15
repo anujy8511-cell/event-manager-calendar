@@ -1,5 +1,5 @@
 === Event Manager + Calendar ===
-Contributors: yourusername
+Contributors: Anuj Kumar Yadav
 Tags: events, calendar, fullcalendar, event manager
 Requires at least: 5.0
 Tested up to: 6.6

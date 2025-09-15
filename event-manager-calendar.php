@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: Event Manager + Calendar
- * Plugin URI: https://github.com/yourusername/event-manager-calendar
+ * Plugin URI: https://github.com/anujy8511-cell/event-manager-calendar
  * Description: Lightweight Event Manager with FullCalendar integration. Adds an Event CPT, admin fields, REST API and a [emc_calendar] shortcode.
  * Version: 1.0.0
- * Author: Your Name
- * Author URI: https://github.com/yourusername
+ * Author: Anuj Kumar
+ * Author URI: https://github.com/anujy8511-cell
  * License: GPL2
  * Text Domain: event-manager-calendar
  */
